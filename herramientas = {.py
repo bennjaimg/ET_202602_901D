@@ -20,11 +20,40 @@ def leer_opciones():
     while True:
         try:
             opcion=int(input('ingrese su opcion'))
-            return opcion
+            if 1 <= opcion <= 6 :
+                return 
+            else:
+                print('opcion invalida , intente de nuevo')
         except ValueError:
-            print
+            print('seleccione una opcion valida')
 
 
+def validar_texto(texto):
+    return texto.strip().lower() != ''
+
+def unidades_categoria(herramientas , bodega, categoria):
+    for categoria in herramientas.len():
+        return print((bodega[categoria]))
+
+def pedir_categoria():
+    while True:
+        categoria = input('ingrese categoria')
+        if validar_texto(categoria):
+            return categoria
+        unidades_categoria(categoria)
+
+
+def validar_precio():
+    while True:
+        try:
+            p_min = int(input('ingrese valor minimo'))
+            p_max = int(input('ingrese valor maximo'))
+            if p_min == 0 or p_max == 0:
+                print()
+        except: TypeError
+
+
+def busqueda_precio(herramientas , bodega , p_min , p_max):
 
 
 
@@ -51,4 +80,4 @@ while True:
           
           
           ''')
-    
+    leer_opciones( )
